@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Chicken Breast (Grilled)",
+    "kcalPer100g": 165,
+    "proteinGPer100g": 31,
+    "carbsGPer100g": 0,
+    "fatGPer100g": 3.6,
+    "barcode": null
+  },
+  {
+    "id": 2,
+    "name": "Brown Rice (Cooked)",
+    "kcalPer100g": 112,
+    "proteinGPer100g": 2.6,
+    "carbsGPer100g": 23.5,
+    "fatGPer100g": 0.9,
+    "barcode": null
+  },
+  {
+    "id": 3,
+    "name": "Broccoli (Steamed)",
+    "kcalPer100g": 35,
+    "proteinGPer100g": 2.4,
+    "carbsGPer100g": 7.2,
+    "fatGPer100g": 0.4,
+    "barcode": null
+  },
+  {
+    "id": 4,
+    "name": "Banana",
+    "kcalPer100g": 89,
+    "proteinGPer100g": 1.1,
+    "carbsGPer100g": 22.8,
+    "fatGPer100g": 0.3,
+    "barcode": null
+  },
+  {
+    "id": 5,
+    "name": "Greek Yogurt (Plain)",
+    "kcalPer100g": 59,
+    "proteinGPer100g": 10,
+    "carbsGPer100g": 3.6,
+    "fatGPer100g": 0.4,
+    "barcode": null
+  },
+  {
+    "id": 6,
+    "name": "Almonds",
+    "kcalPer100g": 579,
+    "proteinGPer100g": 21.2,
+    "carbsGPer100g": 21.6,
+    "fatGPer100g": 49.9,
+    "barcode": null
+  },
+  {
+    "id": 7,
+    "name": "Oatmeal (Cooked)",
+    "kcalPer100g": 71,
+    "proteinGPer100g": 2.5,
+    "carbsGPer100g": 12,
+    "fatGPer100g": 1.5,
+    "barcode": null
+  },
+  {
+    "id": 8,
+    "name": "Eggs (Boiled)",
+    "kcalPer100g": 155,
+    "proteinGPer100g": 12.6,
+    "carbsGPer100g": 1.1,
+    "fatGPer100g": 10.6,
+    "barcode": null
+  },
+  {
+    "id": 9,
+    "name": "Salmon (Grilled)",
+    "kcalPer100g": 206,
+    "proteinGPer100g": 22.1,
+    "carbsGPer100g": 0,
+    "fatGPer100g": 12.4,
+    "barcode": null
+  },
+  {
+    "id": 10,
+    "name": "Sweet Potato (Baked)",
+    "kcalPer100g": 90,
+    "proteinGPer100g": 2,
+    "carbsGPer100g": 20.7,
+    "fatGPer100g": 0.2,
+    "barcode": null
+  }
+]
