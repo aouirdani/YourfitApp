@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Barbell Bench Press",
+    "primaryMuscle": "Chest",
+    "equipment": "Barbell",
+    "videoUrl": "https://example.com/bench-press"
+  },
+  {
+    "id": 2,
+    "name": "Squat",
+    "primaryMuscle": "Quadriceps",
+    "equipment": "Barbell",
+    "videoUrl": "https://example.com/squat"
+  },
+  {
+    "id": 3,
+    "name": "Deadlift",
+    "primaryMuscle": "Back",
+    "equipment": "Barbell",
+    "videoUrl": "https://example.com/deadlift"
+  },
+  {
+    "id": 4,
+    "name": "Pull-ups",
+    "primaryMuscle": "Back",
+    "equipment": "Pull-up Bar",
+    "videoUrl": null
+  },
+  {
+    "id": 5,
+    "name": "Push-ups",
+    "primaryMuscle": "Chest",
+    "equipment": "Bodyweight",
+    "videoUrl": null
+  },
+  {
+    "id": 6,
+    "name": "Dumbbell Shoulder Press",
+    "primaryMuscle": "Shoulders",
+    "equipment": "Dumbbell",
+    "videoUrl": null
+  },
+  {
+    "id": 7,
+    "name": "Bicep Curls",
+    "primaryMuscle": "Biceps",
+    "equipment": "Dumbbell",
+    "videoUrl": null
+  },
+  {
+    "id": 8,
+    "name": "Tricep Dips",
+    "primaryMuscle": "Triceps",
+    "equipment": "Dip Station",
+    "videoUrl": null
+  },
+  {
+    "id": 9,
+    "name": "Leg Press",
+    "primaryMuscle": "Quadriceps",
+    "equipment": "Machine",
+    "videoUrl": null
+  },
+  {
+    "id": 10,
+    "name": "Plank",
+    "primaryMuscle": "Core",
+    "equipment": "Bodyweight",
+    "videoUrl": null
+  }
+]
