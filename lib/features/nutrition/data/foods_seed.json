@@ -1,0 +1,7 @@
+[
+	{"id":1,"name":"Chicken Breast","kcal_per_100g":165,"protein_g_per_100g":31,"carbs_g_per_100g":0,"fat_g_per_100g":3.6},
+	{"id":2,"name":"Brown Rice","kcal_per_100g":111,"protein_g_per_100g":2.6,"carbs_g_per_100g":23,"fat_g_per_100g":0.9},
+	{"id":3,"name":"Broccoli","kcal_per_100g":34,"protein_g_per_100g":2.8,"carbs_g_per_100g":7,"fat_g_per_100g":0.4},
+	{"id":4,"name":"Egg","kcal_per_100g":155,"protein_g_per_100g":13,"carbs_g_per_100g":1.1,"fat_g_per_100g":11},
+	{"id":5,"name":"Greek Yogurt","kcal_per_100g":59,"protein_g_per_100g":10,"carbs_g_per_100g":3.6,"fat_g_per_100g":0.4}
+]

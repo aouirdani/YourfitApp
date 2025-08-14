@@ -1,0 +1,21 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    prefer_const_constructors: true
+    prefer_const_literals_to_create_immutables: true
+    avoid_print: true
+    always_declare_return_types: true
+    always_put_control_body_on_new_line: true
+    directives_ordering: true
+    prefer_final_locals: true
+    unawaited_futures: true
+    use_named_constants: true
+
+analyzer:
+  errors:
+    invalid_annotation_target: ignore
+  exclude:
+    - build/**
+    - lib/**.freezed.dart
+    - lib/**.g.dart
