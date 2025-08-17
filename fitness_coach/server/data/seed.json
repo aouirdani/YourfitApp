@@ -1,0 +1,277 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "email": "test@example.com",
+      "username": "demo",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "workouts": [
+    {
+      "id": "w1",
+      "name": "Full Body Workout A",
+      "type": "strength",
+      "durationMin": 45,
+      "description": "Complete full body strength training workout",
+      "exercises": [
+        {
+          "id": "e1",
+          "name": "Barbell Squat",
+          "sets": 4,
+          "reps": 8,
+          "restSec": 90,
+          "notes": "Keep back straight, go below parallel"
+        },
+        {
+          "id": "e2",
+          "name": "Bench Press",
+          "sets": 4,
+          "reps": 8,
+          "restSec": 90,
+          "notes": "Control the weight, full range of motion"
+        },
+        {
+          "id": "e3",
+          "name": "Bent Over Row",
+          "sets": 4,
+          "reps": 10,
+          "restSec": 60,
+          "notes": "Keep core tight"
+        },
+        {
+          "id": "e4",
+          "name": "Overhead Press",
+          "sets": 3,
+          "reps": 10,
+          "restSec": 60,
+          "notes": "Press straight up"
+        },
+        {
+          "id": "e5",
+          "name": "Romanian Deadlift",
+          "sets": 3,
+          "reps": 12,
+          "restSec": 60,
+          "notes": "Feel the stretch in hamstrings"
+        },
+        {
+          "id": "e6",
+          "name": "Pull-ups",
+          "sets": 3,
+          "reps": 8,
+          "restSec": 90,
+          "notes": "Use assistance if needed"
+        },
+        {
+          "id": "e7",
+          "name": "Plank",
+          "sets": 3,
+          "reps": 60,
+          "restSec": 30,
+          "notes": "Hold for 60 seconds"
+        },
+        {
+          "id": "e8",
+          "name": "Face Pulls",
+          "sets": 3,
+          "reps": 15,
+          "restSec": 45,
+          "notes": "Light weight, focus on form"
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "name": "HIIT Cardio",
+      "type": "cardio",
+      "durationMin": 30,
+      "description": "High intensity interval training",
+      "exercises": [
+        {
+          "id": "e9",
+          "name": "Warm-up Jog",
+          "sets": 1,
+          "reps": 5,
+          "restSec": 0,
+          "notes": "5 minutes easy pace"
+        },
+        {
+          "id": "e10",
+          "name": "Sprint Intervals",
+          "sets": 8,
+          "reps": 30,
+          "restSec": 90,
+          "notes": "30 seconds sprint, 90 seconds rest"
+        },
+        {
+          "id": "e11",
+          "name": "Cool-down Walk",
+          "sets": 1,
+          "reps": 5,
+          "restSec": 0,
+          "notes": "5 minutes easy walk"
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "name": "Upper Body Push",
+      "type": "strength",
+      "durationMin": 40,
+      "description": "Focus on chest, shoulders, and triceps",
+      "exercises": [
+        {
+          "id": "e12",
+          "name": "Incline Dumbbell Press",
+          "sets": 4,
+          "reps": 10,
+          "restSec": 75,
+          "notes": "30-45 degree incline"
+        },
+        {
+          "id": "e13",
+          "name": "Dips",
+          "sets": 3,
+          "reps": 12,
+          "restSec": 60,
+          "notes": "Lean forward for chest focus"
+        },
+        {
+          "id": "e14",
+          "name": "Lateral Raises",
+          "sets": 4,
+          "reps": 15,
+          "restSec": 45,
+          "notes": "Control the weight"
+        },
+        {
+          "id": "e15",
+          "name": "Cable Flyes",
+          "sets": 3,
+          "reps": 12,
+          "restSec": 45,
+          "notes": "Squeeze at the top"
+        },
+        {
+          "id": "e16",
+          "name": "Tricep Pushdowns",
+          "sets": 3,
+          "reps": 15,
+          "restSec": 45,
+          "notes": "Keep elbows tucked"
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "name": "Lower Body Power",
+      "type": "strength",
+      "durationMin": 50,
+      "description": "Leg day focused on power and strength",
+      "exercises": [
+        {
+          "id": "e17",
+          "name": "Back Squat",
+          "sets": 5,
+          "reps": 5,
+          "restSec": 120,
+          "notes": "Heavy weight, explosive up"
+        },
+        {
+          "id": "e18",
+          "name": "Front Squat",
+          "sets": 3,
+          "reps": 8,
+          "restSec": 90,
+          "notes": "Keep elbows high"
+        },
+        {
+          "id": "e19",
+          "name": "Leg Press",
+          "sets": 4,
+          "reps": 12,
+          "restSec": 60,
+          "notes": "Full range of motion"
+        },
+        {
+          "id": "e20",
+          "name": "Walking Lunges",
+          "sets": 3,
+          "reps": 20,
+          "restSec": 60,
+          "notes": "10 per leg"
+        },
+        {
+          "id": "e21",
+          "name": "Calf Raises",
+          "sets": 4,
+          "reps": 15,
+          "restSec": 45,
+          "notes": "Pause at the top"
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "name": "Yoga Flow",
+      "type": "flexibility",
+      "durationMin": 30,
+      "description": "Relaxing yoga session for flexibility",
+      "exercises": [
+        {
+          "id": "e22",
+          "name": "Sun Salutation A",
+          "sets": 3,
+          "reps": 1,
+          "restSec": 30,
+          "notes": "Flow through the sequence"
+        },
+        {
+          "id": "e23",
+          "name": "Warrior Sequence",
+          "sets": 2,
+          "reps": 1,
+          "restSec": 30,
+          "notes": "Hold each pose for 30 seconds"
+        },
+        {
+          "id": "e24",
+          "name": "Pigeon Pose",
+          "sets": 2,
+          "reps": 1,
+          "restSec": 0,
+          "notes": "2 minutes each side"
+        },
+        {
+          "id": "e25",
+          "name": "Savasana",
+          "sets": 1,
+          "reps": 1,
+          "restSec": 0,
+          "notes": "5 minutes relaxation"
+        }
+      ]
+    }
+  ],
+  "workoutLogs": [],
+  "activePlan": {
+    "id": "p1",
+    "name": "Beginner Strength Program",
+    "week": [
+      {
+        "weekday": 1,
+        "workoutId": "w1"
+      },
+      {
+        "weekday": 3,
+        "workoutId": "w2"
+      },
+      {
+        "weekday": 5,
+        "workoutId": "w3"
+      }
+    ]
+  }
+}
